@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torch Pro</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<div class="container">
+
+    <!-- Heading -->
+    <h1>Torch App</h1>
+    <p class="subtitle">Premium Flashlight Simulator</p>
+
+    <!-- Torch -->
+    <div class="torch-container">
+
+        <div id="beam" class="beam"></div>
+
+        <div class="torch-container">
+
+    <div id="beam" class="beam"></div>
+
+    <svg id="torch" class="torch" width="120" height="120" viewBox="0 0 64 64">
+
+        <circle
+            cx="32"
+            cy="22"
+            r="12"
+            fill="#666"
+            id="bulb">
+        </circle>
+
+        <rect
+            x="27"
+            y="34"
+            width="10"
+            height="18"
+            rx="3"
+            fill="#999">
+        </rect>
+
+        <rect
+            x="24"
+            y="52"
+            width="16"
+            height="6"
+            rx="2"
+            fill="#444">
+        </rect>
+
+    </svg>
+
+</div>
+    </div>
+
+    <!-- Status -->
+    <h2 id="status">
+        ⚫ Flashlight Inactive
+    </h2>
+
+    <!-- Toggle Button -->
+    <button id="btn" onclick="toggleTorch()">
+        Turn ON
+    </button>
+
+    <!-- Brightness -->
+    <div class="card">
+
+        <div class="row">
+
+            <span>Brightness</span>
+
+            <span id="brightnessValue">
+                50%
+            </span>
+
+        </div>
+
+        <inputtype="range"
+            id="brightness"
+            min="20"
+            max="100"
+            value="50">
+
+    </div>
+
+    <!-- Quick Actions -->
+
+    <div class="actions">
+
+        <button class="action-btn" onclick="sosMode()">
+            🆘 SOS
+        </button>
+
+        <button class="action-btn" onclick="strobeMode()">
+            ⚡ Strobe
+        </button>
+
+    </div>
+
+    <!-- Info -->
+
+    <div class="info-card">
+
+        <div class="info">
+
+            <span>🔋 Battery</span>
+
+            <span id="battery">
+                Loading...
+            </span>
+
+        </div>
+
+        <div class="info">
+
+            <span>🕒 Time</span>
+
+            <span id="clock"></span>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <span>
+            Designed & Developed by Karthick
+        </span>
+
+    </footer>
+
+</div>
+<div class="particles">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
